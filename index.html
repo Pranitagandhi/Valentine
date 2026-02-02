@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Be My Valentine?</title>
+</head>
+
+<body style="background:#fff0f3;text-align:center;font-family:sans-serif;display:flex;justify-content:center;align-items:center;height:100vh;overflow:hidden;">
+  <div style="background:white;padding:40px;border-radius:20px;box-shadow:0 5px 15px rgba(0,0,0,0.1);">
+    <h1 style="color:#ff4d6d">Will you be my Valentine? ❤️</h1>
+    <button onclick="alert('I knew you would say yes! I love you! 😘')" style="background:#ff4d6d;color:white;padding:15px 30px;border:none;border-radius:10px;font-size:20px;cursor:pointer;">YES</button>
+    <button id="no" onmouseover="move()" onclick="move()" style="position:absolute;padding:15px 30px;border-radius:10px;font-size:20px;">NO</button>
+  </div>
+
+  <script>
+    function move(){
+      var b=document.getElementById('no');
+      b.style.left=Math.random()*(window.innerWidth-100)+'px';
+      b.style.top=Math.random()*(window.innerHeight-100)+'px';
+    }
+  </script>
+</body>
+</html>
